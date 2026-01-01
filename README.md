@@ -10,8 +10,6 @@ A lightweight Gradio‑based chatbot that answers questions about **user** using
 - [Configuration](#configuration)
 - [Running the App](#running-the-app)
 - [Project Structure](#project-structure)
-- [Contributing](#contributing)
-- [License](#license)
 
 ---
 
@@ -107,22 +105,5 @@ ResumeParseAI/
 │  └─ demo.png                # (optional) screenshot for README
 └─ README.md
 ```
-
----
-
-## Contributing
-Contributions are welcome! Feel free to open issues or submit pull requests.
-1. Fork the repository.
-2. Create a feature branch (`git checkout -b feature/your-feature`).
-3. Commit your changes and push to your fork.
-4. Open a Pull Request describing the changes.
-Please ensure that new code follows the existing style and that the app still runs with `python aboutme_chatbot.py`.
-
----
-
-## License
-This project is licensed under the **MIT License** – see the `LICENSE` file for details.
-
----
 
 *Happy chatting!* 🎉
